@@ -1,61 +1,61 @@
 {
-  "generated_at": "2026-11-23T20:56:25.019699+00:00",
+  "generated_at": "2026-11-30T22:05:08.921655+00:00",
   "source": "The Adzuna API",
   "attribution_url": "http://www.adzuna.co.uk/",
   "queries": [
     {
       "keyword": "sports data scientist",
       "country": "us",
-      "count": 3,
+      "count": 5,
       "match_type": "precise (all words)",
-      "sample_size": 3,
-      "avg_salary_min": 184970.0,
-      "avg_salary_max": 184970.0
+      "sample_size": 5,
+      "avg_salary_min": 162396.0,
+      "avg_salary_max": 162396.0
     },
     {
       "keyword": "sports scientist football",
       "country": "gb",
-      "count": 9,
+      "count": 11,
       "match_type": "precise (all words)",
-      "sample_size": 9,
-      "avg_salary_min": 31415.0,
-      "avg_salary_max": 33062.0
+      "sample_size": 11,
+      "avg_salary_min": 34403.0,
+      "avg_salary_max": 35751.0
     },
     {
       "keyword": "sports analyst",
       "country": "gb",
-      "count": 12,
+      "count": 7,
       "match_type": "precise (all words)",
-      "sample_size": 12,
-      "avg_salary_min": 61614.0,
-      "avg_salary_max": 64114.0
+      "sample_size": 7,
+      "avg_salary_min": 55419.0,
+      "avg_salary_max": 55419.0
     },
     {
       "keyword": "performance analyst",
       "country": "gb",
-      "count": 353,
+      "count": 339,
       "match_type": "precise (all words)",
       "sample_size": 20,
-      "avg_salary_min": 74587.0,
-      "avg_salary_max": 80633.0
+      "avg_salary_min": 68711.0,
+      "avg_salary_max": 75943.0
     },
     {
       "keyword": "motorsport engineer",
       "country": "gb",
-      "count": 182,
+      "count": 166,
       "match_type": "precise (all words)",
       "sample_size": 20,
-      "avg_salary_min": 46141.0,
-      "avg_salary_max": 51191.0
+      "avg_salary_min": 49720.0,
+      "avg_salary_max": 54590.0
     },
     {
       "keyword": "cycling analyst",
       "country": "gb",
-      "count": 15,
+      "count": 16,
       "match_type": "precise (all words)",
-      "sample_size": 15,
-      "avg_salary_min": 49155.0,
-      "avg_salary_max": 49155.0
+      "sample_size": 16,
+      "avg_salary_min": 48673.0,
+      "avg_salary_max": 48673.0
     },
     {
       "keyword": "basketball analyst",
