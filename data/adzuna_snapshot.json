@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:05:08.921655+00:00",
+  "generated_at": "2026-12-07T22:34:53.524314+00:00",
   "source": "The Adzuna API",
   "attribution_url": "http://www.adzuna.co.uk/",
   "queries": [
@@ -15,47 +15,47 @@
     {
       "keyword": "sports scientist football",
       "country": "gb",
-      "count": 11,
+      "count": 7,
       "match_type": "precise (all words)",
-      "sample_size": 11,
-      "avg_salary_min": 34403.0,
-      "avg_salary_max": 35751.0
+      "sample_size": 7,
+      "avg_salary_min": 35890.0,
+      "avg_salary_max": 38008.0
     },
     {
       "keyword": "sports analyst",
       "country": "gb",
-      "count": 7,
+      "count": 6,
       "match_type": "precise (all words)",
-      "sample_size": 7,
-      "avg_salary_min": 55419.0,
-      "avg_salary_max": 55419.0
+      "sample_size": 6,
+      "avg_salary_min": 67925.0,
+      "avg_salary_max": 70092.0
     },
     {
       "keyword": "performance analyst",
       "country": "gb",
-      "count": 339,
+      "count": 334,
       "match_type": "precise (all words)",
       "sample_size": 20,
-      "avg_salary_min": 68711.0,
-      "avg_salary_max": 75943.0
+      "avg_salary_min": 58994.0,
+      "avg_salary_max": 70284.0
     },
     {
       "keyword": "motorsport engineer",
       "country": "gb",
-      "count": 166,
+      "count": 178,
       "match_type": "precise (all words)",
       "sample_size": 20,
-      "avg_salary_min": 49720.0,
-      "avg_salary_max": 54590.0
+      "avg_salary_min": 50634.0,
+      "avg_salary_max": 55232.0
     },
     {
       "keyword": "cycling analyst",
       "country": "gb",
-      "count": 16,
+      "count": 18,
       "match_type": "precise (all words)",
-      "sample_size": 16,
-      "avg_salary_min": 48673.0,
-      "avg_salary_max": 48673.0
+      "sample_size": 18,
+      "avg_salary_min": 48345.0,
+      "avg_salary_max": 48345.0
     },
     {
       "keyword": "basketball analyst",
